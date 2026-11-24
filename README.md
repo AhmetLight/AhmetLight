@@ -56,15 +56,6 @@ dotnet run --project LightEngine.Editor/LightEngine.Editor.csproj
 
 ---
 
-#### ⚡ [C Algorithms & Data Structures](https://github.com/AhmetLight/Siralama-ve-Trie-ProjeOdevi)
-> *Empirical runtime benchmarking and prefix-tree data structure implementations in pure C.*
-
-- **Empirical Sorting Benchmark:** Comparative execution analysis between Insertion Sort ($O(n^2)$ adaptive) and Selection Sort ($O(n^2)$ minimal write swaps) on identical randomized datasets ($N=500$) using high-precision CPU clock instrumentation.
-- **Alternating Extremal Interleaver:** Dual-pointer traversal (`bas`/`son`) generating interleaved max-min wavefront sequences.
-- **Dynamic Prefix Tree (Trie):** Memory-safe 26-ary tree with $O(L)$ insertion and prefix retrieval using `calloc` node allocation.
-
----
-
 ### 📊 GitHub Activity & Metrics
 
 <div align="center">
