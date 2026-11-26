@@ -1,7 +1,7 @@
 <div align="center">
 
-  <h1>👋 Hi, I'm Ahmet Light</h1>
-  <p><strong>Software Engineer • Game Engine & Systems Developer • Low-Latency Architect</strong></p>
+  <h1>Ahmet Işık</h1>
+  <p><strong>Software Developer &bull; UI/UX Designer &bull; Game Engine &amp; Mobile Developer</strong> (<code>@AhmetLight</code>)</p>
 
   <p>
     <a href="mailto:ahmetlight35@gmail.com"><img src="https://img.shields.io/badge/Email-ahmetlight35%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -13,41 +13,41 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
-I am a software engineer specialized in **systems programming**, **real-time game engine architecture**, and **high-performance computing**. I enjoy building software from the hardware up—focusing on deterministic physics loops, SIMD optimizations, zero-GC memory allocation patterns, and modular developer tooling.
+I am a Software Developer and UI/UX Designer building cross-platform mobile applications, modern web interfaces, desktop software, and custom game engine architecture.
 
-- 💻 **Core Focus:** Game engine architecture (2D/3D), graphics pipelines, Roslyn live hot-reloading, and low-latency C#/.NET 9 & C systems.
-- ⚡ **Engineering Principles:** Zero Gen0/Gen1 GC allocations on hot paths, decoupled Service Locator patterns, clean API design, and automated test-driven verification.
-- 🎯 **Current Endeavors:** Expanding real-time rendering features (CSM shadows, SSAO, PBR), custom tooling, and high-throughput systems.
+- **Desktop & Game Engine Development:** Designing modular 2D/3D engine systems in C# / .NET 9 (`LightEngine`) alongside scripting and data workflows in Python and SQL.
+- **Mobile Development:** Building native Android and cross-platform mobile applications with Kotlin, Java, Dart, and Flutter.
+- **Web & UI/UX Design:** Designing websites, design systems, and user-centered product interfaces in Figma and implementing them for the web.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### Tech Stack & Skills
 
 <div align="center">
 
 | Domain | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC292B?style=flat-square&logo=microsoft-sql-server&logoColor=white) |
-| **Runtimes & Frameworks** | ![.NET 9](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white) ![ImGui](https://img.shields.io/badge/Dear%20ImGui-000000?style=flat-square) ![Roslyn](https://img.shields.io/badge/Roslyn%20Compiler-512BD4?style=flat-square) |
-| **Physics & Systems** | ![BepuPhysics v2](https://img.shields.io/badge/BepuPhysics%20v2.4-SIMD%20Physics-orange?style=flat-square) ![Zero-GC](https://img.shields.io/badge/Memory-Zero--GC%20Object%20Pools-brightgreen?style=flat-square) |
-| **Dev Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visual%20studio&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual%20studio%20code&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Languages** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| **Mobile & Frameworks** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![.NET 9](https://img.shields.io/badge/.NET_9-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| **Web & UI/UX Design** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
+| **Game & Tools** | ![MonoGame](https://img.shields.io/badge/MonoGame-E73C00?style=flat-square&logo=monogame&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white) ![BepuPhysics](https://img.shields.io/badge/BepuPhysics-2E8B57?style=flat-square) ![Dear ImGui](https://img.shields.io/badge/Dear_ImGui-1E90FF?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 </div>
 
 ---
 
-### 🌟 Featured Engineering Projects
+### Projects & Work
 
-#### 🎮 [LightEngine — Hybrid 2D + 3D Game Engine & Editor](https://github.com/AhmetLight/LightEngine)
-> *A modular, low-spec 2D & 3D hybrid game engine and interactive docking editor in C# / .NET 9.*
+#### [LightEngine — Hybrid 2D/3D Game Engine & Visual Editor](https://github.com/AhmetLight/LightEngine)
+![Open Source](https://img.shields.io/badge/Open_Source-GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Release](https://img.shields.io/badge/Release-v1.0.0-00C853?style=flat-square) ![.NET 9](https://img.shields.io/badge/C%23-.NET_9-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
-- **Hybrid Architecture:** Decoupled Service Locator pattern (`Engine.Services`) enabling clean testability, deterministic 60Hz physics accumulation, and zero Gen0/Gen1 GC spikes via `ObjectPool<T>` pre-allocations.
-- **3D Atmospheric Pipeline:** Blinn-Phong & PBR specular workflows, Cascaded Shadow Maps (CSM), baked static radiosity lightmaps, procedural terrain sampling, and post-processing (Bloom, FXAA, SSAO).
-- **Physics Dynamics:** Integrated high-speed SIMD unmanaged physics (**BepuPhysics v2.4**) alongside custom character controllers and 2D collision layers.
-- **In-Memory Roslyn Scripting:** Hot-reloads gameplay scripts at runtime with automated state preservation and reflection-based dynamic ImGui inspectors.
-- **Docking Visual Editor:** Custom multi-viewport workspace built on `cimgui` DockBuilder with one-click snapshot Play/Stop scene restoration.
+> *A modular, low-spec 2D and 3D hybrid game engine with an integrated visual docking editor.*
+
+- **Architecture & Physics:** Decoupled service-locator design, deterministic 60Hz fixed-timestep updates, 2D collision layers, and 3D rigid-body/character physics powered by BepuPhysics v2.4.
+- **Rendering Pipeline:** Blinn-Phong and PBR materials, Cascaded Shadow Maps (CSM), baked lightmaps, procedural terrain generation, and post-processing effects (Bloom, FXAA, SSAO).
+- **Scripting & Editor:** Runtime in-memory C# script compilation and live hot-reloading via Roslyn, paired with a multi-viewport Dear ImGui editor and one-click Play/Stop state restoration.
 
 ```bash
 git clone https://github.com/AhmetLight/LightEngine.git
@@ -56,15 +56,33 @@ dotnet run --project LightEngine.Editor/LightEngine.Editor.csproj
 
 ---
 
-### 📊 GitHub Activity & Metrics
+#### 3D AI Companion — Interactive Desktop Assistant
+![Status](https://img.shields.io/badge/Status-Upcoming_Release-FF9800?style=flat-square) ![Visibility](https://img.shields.io/badge/Project-In_Development-555555?style=flat-square)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AhmetLight&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" alt="Ahmet's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmetLight&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
-</div>
+> *An upcoming, local-first 3D AI companion and interactive desktop assistant currently in active development.*
+
+- Building a real-time 3D character interaction experience featuring expressive animation control, conversational voice workflows, and extensible desktop tooling — planned for future release.
+
+---
+
+#### Android & Mobile Applications
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter_%2F_Dart-02569B?style=flat-square&logo=flutter&logoColor=white) ![Private](https://img.shields.io/badge/Visibility-Private-555555?style=flat-square)
+
+> *Native Android and cross-platform mobile applications developed outside of public repositories.*
+
+- Built personal finance tracking, structured content feeds, and productivity mobile applications with modern UI flows and persistent local data storage.
+
+---
+
+#### Web Development & UI/UX Design
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Web](https://img.shields.io/badge/Frontend-HTML5_%2F_CSS3_%2F_JS-E34F26?style=flat-square&logo=html5&logoColor=white)
+
+> *Website designs, responsive layouts, and UI/UX prototypes created in Figma and implemented for the web.*
+
+- Designing end-to-end user interfaces, interactive prototypes, and responsive landing pages focused on clean layout structure and usability.
 
 ---
 
 <div align="center">
-  <p>📫 <em>Feel free to reach out via <a href="mailto:ahmetlight35@gmail.com">ahmetlight35@gmail.com</a> for software engineering opportunities, engine development, or collaborations!</em></p>
+  <p><em>Feel free to reach out via <a href="mailto:ahmetlight35@gmail.com">ahmetlight35@gmail.com</a> for software development, UI/UX design, or engineering collaborations.</em></p>
 </div>
