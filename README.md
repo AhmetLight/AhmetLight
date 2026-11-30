@@ -4,6 +4,7 @@
   <p><strong>Software Developer &bull; UI/UX Designer &bull; Game Engine &amp; Mobile Developer</strong> (<code>@AhmetLight</code>)</p>
 
   <p>
+    <a href="https://shiningdevelopment.com"><img src="https://img.shields.io/badge/Website-shiningdevelopment.com-0052CC?style=for-the-badge&logo=safari&logoColor=white" alt="Website" /></a>
     <a href="mailto:ahmetlight35@gmail.com"><img src="https://img.shields.io/badge/Email-ahmetlight35%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://github.com/AhmetLight"><img src="https://img.shields.io/badge/GitHub-AhmetLight-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <img src="https://img.shields.io/badge/Status-Open_to_Opportunities-00C853?style=for-the-badge" alt="Status" />
@@ -84,5 +85,5 @@ dotnet run --project LightEngine.Editor/LightEngine.Editor.csproj
 ---
 
 <div align="center">
-  <p><em>Feel free to reach out via <a href="mailto:ahmetlight35@gmail.com">ahmetlight35@gmail.com</a> for software development, UI/UX design, or engineering collaborations.</em></p>
+  <p><em>Feel free to reach out via <a href="mailto:ahmetlight35@gmail.com">ahmetlight35@gmail.com</a> or explore <a href="https://shiningdevelopment.com">shiningdevelopment.com</a> for software engineering, UI/UX design, or collaborations.</em></p>
 </div>
